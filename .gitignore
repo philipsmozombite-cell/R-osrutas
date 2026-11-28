@@ -1,8 +1,20 @@
-.venv/
-__pycache__/
+# Dependencias
 node_modules/
-dist/
-.env
-.ipynb_checkpoints/
-db.sqlite3
 
+# Caché de npm
+.npm-cache/
+frontend/.npm-cache/
+
+# Variables de entorno
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Modelos temporales
+*.h5
+*.pkl
